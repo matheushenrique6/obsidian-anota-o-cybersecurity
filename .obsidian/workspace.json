@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "d45221b0308fb11b",
+        "id": "ee0a3b7e4af2aaae",
         "type": "tabs",
         "children": [
           {
-            "id": "d8123508c5f286ed",
+            "id": "dbea78421857e23e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sem título.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Sem título"
+              "title": "Nova aba"
             }
           }
         ]
@@ -171,8 +167,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d8123508c5f286ed",
+  "active": "dbea78421857e23e",
   "lastOpenFiles": [
+    "Sem título.md",
     "1-nootbook/1-cyber security/fortinet/Nse1/Segurança Cibernética.md",
     "1-nootbook/1-cyber security/ataques/Injeção de HTML.md",
     "1-nootbook/2- redes/Fundamentos de rede/2-Endereços IP.md",
@@ -181,7 +178,6 @@
     "rasculho.md",
     "Sem título 1.md",
     "Sem título.base",
-    "Sem título.md",
     "1-nootbook/1-cyber security/MAlwa/Ransower/FICHA DE ANÁLISE DE MALWARE E EFICIÊNCIA DE ANTIVÍRUS DE BOOT.md",
     "FICHA DE ANÁLISE DE MALWARE E EFICIÊNCIA DE ANTIVÍRUS DE BOOT.pdf",
     "6-roteros/como estudar com obisindio.md",
